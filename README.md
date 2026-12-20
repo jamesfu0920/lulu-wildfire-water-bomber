@@ -1,5 +1,11 @@
 # Wildfire Water Bomber — Scoop. Drop. Save the town.
 
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/jamesfu0920/lulu-wildfire-water-bomber/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/jamesfu0920/lulu-wildfire-water-bomber/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+
+Entered in [Make the best flight game](https://make.fun/bounty/best-flight-game-20261220-1200) on make.fun.
+
 A complete chase-view flight game in plain HTML, CSS and JavaScript.
 Open `game/index.html` in a desktop browser — it plays fully offline,
 with no network requests and no external assets. All art is drawn on
